@@ -1,0 +1,43 @@
+section.hero {
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.hero h1 {
+  text-transform: uppercase;
+  font-size: 4rem;
+}
+section.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+section.grid .cell {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  isolation: isolate;
+  background: #e8e4de;
+  overflow: hidden;
+}
+.cell img {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+section.grid .loader {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: #0a0a0a;
+}
